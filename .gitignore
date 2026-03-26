@@ -1,0 +1,27 @@
+# Ambiente
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Logs
+logs/
+*.log
+
+# Docker volumes locais
+postgres_data/
+prefect_data/
+metabase_data/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
